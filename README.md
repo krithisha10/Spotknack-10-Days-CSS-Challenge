@@ -14,3 +14,24 @@ This repository contains my daily tasks and practice exercises completed as part
 - HTML
 - CSS
 
+## Day 2 – CSS Box Model
+
+- Created a centered card layout using HTML and CSS.
+- Applied padding and margin to manage spacing.
+- Added borders and rounded corners.
+- Used box-shadow to create a shadow effect.
+- Styled the card with a title, description, and button.
+
+### Concepts Practised
+- CSS Margin
+- CSS Padding
+- CSS Border
+- Border Radius
+- Box Shadow
+- Background Color
+- Text Alignment
+
+### Output
+[View Day 2 – CSS Box Model](https://krithisha10.github.io/Spotknack-10-Days-CSS-Challenge/day2-box-model/)
+
+
