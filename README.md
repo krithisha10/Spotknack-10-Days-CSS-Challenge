@@ -43,4 +43,12 @@ This repository contains my daily tasks and practice exercises completed as part
 
 **Live Output:** https://krithisha10.github.io/Spotknack-10-Days-CSS-Challenge/day3-flexbox/
 
+### Day 4 – CSS Grid Layout
+
+- Created a 3 × 3 photo gallery using CSS Grid.
+- Arranged 9 images into equal-sized boxes.
+- Applied uniform spacing using the `gap` property.
+
+**Live Output:** https://krithisha10.github.io/Spotknack-10-Days-CSS-Challenge/day4-css-grid/
+
 
