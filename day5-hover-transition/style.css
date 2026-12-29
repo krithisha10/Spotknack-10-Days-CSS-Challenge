@@ -1,0 +1,52 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    text-align: center;
+    padding: 50px;
+}
+
+h1 {
+    color: #333;
+}
+
+.button-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 50px;
+    flex-wrap: wrap;
+}
+
+button {
+    padding: 15px 25px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.color-btn {
+    background-color: #2563eb;
+}
+
+.color-btn:hover {
+    background-color: #f97316;
+}
+
+.scale-btn {
+    background-color: #16a34a;
+}
+
+.scale-btn:hover {
+    transform: scale(1.2);
+}
+
+.rotate-btn {
+    background-color: #9333ea;
+}
+
+.rotate-btn:hover {
+    transform: rotate(5deg);
+}
