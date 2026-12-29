@@ -73,3 +73,13 @@ This repository contains my daily tasks and practice exercises completed as part
 **Live Output:** https://krithisha10.github.io/Spotknack-10-Days-CSS-Challenge/day6-positioning/
 
 
+### Day 7 – Pseudo-classes & Pseudo-elements
+
+- Created an unordered list with custom star icons.
+- Used the `::before` pseudo-element to display stars.
+- Applied the `:hover` pseudo-class to change text colour.
+- Styled the list with proper spacing and alignment.
+
+**Live Output:** https://krithisha10.github.io/Spotknack-10-Days-CSS-Challenge/day7-pseudo-elements/
+
+
