@@ -43,6 +43,7 @@ This repository contains my daily tasks and practice exercises completed as part
 
 **Live Output:** https://krithisha10.github.io/Spotknack-10-Days-CSS-Challenge/day3-flexbox/
 
+
 ### Day 4 – CSS Grid Layout
 
 - Created a 3 × 3 photo gallery using CSS Grid.
@@ -50,5 +51,15 @@ This repository contains my daily tasks and practice exercises completed as part
 - Applied uniform spacing using the `gap` property.
 
 **Live Output:** https://krithisha10.github.io/Spotknack-10-Days-CSS-Challenge/day4-css-grid/
+
+
+### Day 5 – Hover & Transition Effects
+
+- Created three buttons with different hover effects.
+- Added a smooth background colour change.
+- Applied scale-up and slight rotation effects.
+- Used CSS transitions for smooth animations.
+
+**Live Output:** https://krithisha10.github.io/Spotknack-10-Days-CSS-Challenge/day5-hover-transition/
 
 
