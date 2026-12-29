@@ -63,3 +63,13 @@ This repository contains my daily tasks and practice exercises completed as part
 **Live Output:** https://krithisha10.github.io/Spotknack-10-Days-CSS-Challenge/day5-hover-transition/
 
 
+### Day 6 – CSS Positioning
+
+- Created a full-width hero section with a background image.
+- Added a dark overlay to improve text visibility.
+- Centered the heading, subtitle and button.
+- Used CSS positioning and Flexbox for layout.
+
+**Live Output:** https://krithisha10.github.io/Spotknack-10-Days-CSS-Challenge/day6-positioning/
+
+
