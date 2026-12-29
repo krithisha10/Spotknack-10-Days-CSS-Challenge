@@ -14,6 +14,8 @@ This repository contains my daily tasks and practice exercises completed as part
 - HTML
 - CSS
 
+
+
 ## Day 2 – CSS Box Model
 
 - Created a centered card layout using HTML and CSS.
@@ -35,6 +37,7 @@ This repository contains my daily tasks and practice exercises completed as part
 [View Day 2 – CSS Box Model](https://krithisha10.github.io/Spotknack-10-Days-CSS-Challenge/day2-box-model/)
 
 
+
 ### Day 3 – Flexbox Navigation Bar
 
 - Created a responsive navigation bar using CSS Flexbox.
@@ -44,6 +47,7 @@ This repository contains my daily tasks and practice exercises completed as part
 **Live Output:** https://krithisha10.github.io/Spotknack-10-Days-CSS-Challenge/day3-flexbox/
 
 
+
 ### Day 4 – CSS Grid Layout
 
 - Created a 3 × 3 photo gallery using CSS Grid.
@@ -51,6 +55,7 @@ This repository contains my daily tasks and practice exercises completed as part
 - Applied uniform spacing using the `gap` property.
 
 **Live Output:** https://krithisha10.github.io/Spotknack-10-Days-CSS-Challenge/day4-css-grid/
+
 
 
 ### Day 5 – Hover & Transition Effects
@@ -63,6 +68,7 @@ This repository contains my daily tasks and practice exercises completed as part
 **Live Output:** https://krithisha10.github.io/Spotknack-10-Days-CSS-Challenge/day5-hover-transition/
 
 
+
 ### Day 6 – CSS Positioning
 
 - Created a full-width hero section with a background image.
@@ -71,6 +77,7 @@ This repository contains my daily tasks and practice exercises completed as part
 - Used CSS positioning and Flexbox for layout.
 
 **Live Output:** https://krithisha10.github.io/Spotknack-10-Days-CSS-Challenge/day6-positioning/
+
 
 
 ### Day 7 – Pseudo-classes & Pseudo-elements
@@ -83,6 +90,7 @@ This repository contains my daily tasks and practice exercises completed as part
 **Live Output:** https://krithisha10.github.io/Spotknack-10-Days-CSS-Challenge/day7-pseudo-elements/
 
 
+
 ### Day 8 – Responsive Design
 
 - Created a two-column layout using CSS Flexbox.
@@ -91,6 +99,7 @@ This repository contains my daily tasks and practice exercises completed as part
 - Stacked the content vertically on smaller screens.
 
 **Live Output:** https://krithisha10.github.io/Spotknack-10-Days-CSS-Challenge/day8-responsive-design/
+
 
 
 ### Day 9 – CSS Animations
@@ -107,5 +116,16 @@ This repository contains my daily tasks and practice exercises completed as part
 **Output:** A blue ball continuously moves up and down, demonstrating CSS animations.
 
 **Live Demo:** [View Day 9 – Bouncing Ball Animation](https://krithisha10.github.io/Spotknack-10-Days-CSS-Challenge/day9-animations/)
+
+
+
+### Day 10 – Mini Project: Personal Portfolio
+
+- Created a responsive personal portfolio webpage.
+- Added profile picture, name, role and personal description.
+- Designed a Contact Me button with hover effects.
+- Used CSS Flexbox, transitions and media queries to create a responsive layout.
+
+**Live Demo:** [View Personal Portfolio](https://krithisha10.github.io/Spotknack-10-Days-CSS-Challenge/day10-portfolio/)
 
 
