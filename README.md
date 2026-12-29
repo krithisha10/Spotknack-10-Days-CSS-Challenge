@@ -83,3 +83,13 @@ This repository contains my daily tasks and practice exercises completed as part
 **Live Output:** https://krithisha10.github.io/Spotknack-10-Days-CSS-Challenge/day7-pseudo-elements/
 
 
+### Day 8 – Responsive Design
+
+- Created a two-column layout using CSS Flexbox.
+- Placed text on the left and an image on the right.
+- Used CSS media queries to make the layout responsive.
+- Stacked the content vertically on smaller screens.
+
+**Live Output:** https://krithisha10.github.io/Spotknack-10-Days-CSS-Challenge/day8-responsive-design/
+
+
