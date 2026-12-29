@@ -93,3 +93,19 @@ This repository contains my daily tasks and practice exercises completed as part
 **Live Output:** https://krithisha10.github.io/Spotknack-10-Days-CSS-Challenge/day8-responsive-design/
 
 
+### Day 9 – CSS Animations
+
+**Task:** Created a bouncing ball animation using CSS keyframes.
+
+**Concepts Used:**
+- CSS `@keyframes`
+- `animation` property
+- `transform: translateY()`
+- `infinite` and `alternate` animation
+- `ease-in-out` timing function
+
+**Output:** A blue ball continuously moves up and down, demonstrating CSS animations.
+
+**Live Demo:** [View Day 9 – Bouncing Ball Animation](https://krithisha10.github.io/Spotknack-10-Days-CSS-Challenge/day9-animations/)
+
+
