@@ -35,3 +35,12 @@ This repository contains my daily tasks and practice exercises completed as part
 [View Day 2 – CSS Box Model](https://krithisha10.github.io/Spotknack-10-Days-CSS-Challenge/day2-box-model/)
 
 
+### Day 3 – Flexbox Navigation Bar
+
+- Created a responsive navigation bar using CSS Flexbox.
+- Used `justify-content: space-evenly` to distribute navigation links.
+- Used `flex-wrap: wrap` to support smaller screens.
+
+**Live Output:** https://krithisha10.github.io/Spotknack-10-Days-CSS-Challenge/day3-flexbox/
+
+
